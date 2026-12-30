@@ -71,7 +71,7 @@ public class ShapeDriver {
             System.out.println("Shape: " + s);
             System.out.println("Area: " + s.area());
 
-            System.out.println("----------------");
+
         }
 
     }
